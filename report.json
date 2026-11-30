@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-23T20:18:45.739946+00:00",
-  "candidates": 2793,
-  "accepted": 2269,
+  "generated_at": "2026-11-30T21:30:26.001703+00:00",
+  "candidates": 2753,
+  "accepted": 2265,
   "by_country": {
-    "Brazil": 368,
-    "United Kingdom": 292,
-    "Ukraine": 94,
-    "United States": 1284,
-    "Canada": 180,
-    "Australia": 46,
+    "Brazil": 373,
+    "United Kingdom": 294,
+    "Ukraine": 96,
+    "United States": 1266,
+    "Canada": 182,
+    "Australia": 49,
     "New Zealand": 5
   },
   "by_category": {},
@@ -16,22 +16,23 @@
     "duplicate_of_curated": 34,
     "excluded_closed_or_nsfw": 10,
     "excluded_france": 9,
-    "ok": 2058,
-    "403": 300,
-    "network": 214,
-    "404": 154,
-    "kept_br_uk_not_verified": 211,
-    "400": 12,
-    "500": 7,
+    "ok": 2038,
+    "403": 313,
+    "network": 235,
+    "404": 102,
+    "kept_br_uk_not_verified": 227,
+    "400": 14,
+    "500": 5,
     "html": 9,
-    "218": 2,
+    "218": 1,
+    "530": 1,
     "unknown-media": 5,
     "504": 5,
-    "503": 3,
+    "503": 4,
     "574": 1,
     "502": 5,
-    "429": 1,
-    "408": 11,
+    "416": 4,
+    "408": 5,
     "204": 5,
     "523": 1
   },
@@ -42,28 +43,28 @@
     "Jeremy's previously approved channel numbers cannot be safely matched without his original snapshot."
   ],
   "logos": {
-    "stored_original": 1950,
-    "placeholder_with_channel_name": 137,
-    "stored_repaired": 182
+    "stored_original": 1951,
+    "placeholder_with_channel_name": 138,
+    "stored_repaired": 176
   },
   "epg": {
     "status": "matched",
-    "channels_with_guide": 801,
-    "channels_total": 2269,
-    "programme_entries": 34452,
+    "channels_with_guide": 799,
+    "channels_total": 2265,
+    "programme_entries": 33781,
     "window_days": 4,
     "sources": {
       "all.xml": {
         "channels": 532,
-        "programmes": 14789
+        "programmes": 14342
       },
       "epg_ripper_UK1.xml.gz": {
-        "channels": 49,
-        "programmes": 3660
+        "channels": 50,
+        "programmes": 4032
       },
       "epg_ripper_US2.xml.gz": {
-        "channels": 73,
-        "programmes": 8139
+        "channels": 75,
+        "programmes": 8077
       },
       "epg_ripper_US_LOCALS1.xml.gz": {
         "channels": 0,
@@ -74,28 +75,28 @@
         "programmes": 0
       },
       "epg_ripper_CA2.xml.gz": {
-        "channels": 22,
-        "programmes": 1934
+        "channels": 20,
+        "programmes": 1522
       },
       "epg_ripper_AU1.xml.gz": {
-        "channels": 18,
-        "programmes": 1796
+        "channels": 17,
+        "programmes": 1662
       },
       "epg_ripper_NZ1.xml.gz": {
-        "channels": 3,
-        "programmes": 672
+        "channels": 2,
+        "programmes": 675
       },
       "epg_ripper_UA1.xml.gz": {
-        "channels": 20,
-        "programmes": 214
+        "channels": 19,
+        "programmes": 152
       },
       "epg_ripper_BR1.xml.gz": {
         "channels": 0,
         "programmes": 0
       },
       "epg_ripper_BR2.xml.gz": {
-        "channels": 32,
-        "programmes": 3248
+        "channels": 33,
+        "programmes": 3319
       }
     }
   }
