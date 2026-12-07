@@ -2,12 +2,8 @@ country,channel,tvg_id
 Australia,ABC TV Plus,ABCTVPlus.au@Sydney
 Brazil,A&E Latin America Brazil,AELatinAmerica.us@Brazil
 Brazil,AMC Latin America Brazil,AMCLatinAmerica.us@Brazil
-Brazil,Bem Melhor,BemMelhor.br@SD
-Brazil,Canal START,CanalSTART.br@SD
 Brazil,Canal UOL,CanalUOL.br@SD
 Brazil,Cartoon Network Latin America Brazil,CartoonNetworkLatinAmerica.us@Brazil
-Brazil,Cultura Fast,CulturaFast.br@SD
-Brazil,DumDum,DumDum.br@SD
 Brazil,ESPN,ESPN.br@SD
 Brazil,ESPN 3,ESPN3.br@SD
 Brazil,FIFA+ Portuguese,FIFAPlus.uk@Portuguese
@@ -19,22 +15,20 @@ Brazil,Lifetime Latin America Brazil,LifetimeLatinAmerica.us@Brazil
 Brazil,NickOnline Bob Esponja,NickOnlineBobEsponja.br@HD
 Brazil,NickOnline HD,NickOnline.br@HD
 Brazil,Plenitude TV,PlenitudeTV.br@SD
-Brazil,RecordTV Itapoan,RecordTVItapoan.br@SD
-Brazil,RecordTV Rio,RecordTVRio.br@SD
-Brazil,RecordTV Sao Paulo,RecordTVSaoPaulo.br@SD
+Brazil,Pluto TV Anime BR,PlutoTVAnime.us@BR
+Brazil,RCTV Brasil,RCTVBrasil.br@SD
+Brazil,Record News,RecordNews.br
 Brazil,Rede Seculo 21,RedeSeculo21.br@SD
 Brazil,SBT Kids,SBTKids.br@SD
 Brazil,SBT Nova Mutum,SBTNovaMutum.br@SD
 Brazil,SBT Rondonopolis,SBTRondonopolis.br@SD
-Brazil,Series Classic,SeriesClassic.br@SD
 Brazil,Show do Milhao,ShowdoMilhao.br@SD
 Brazil,Studio Universal Latin America Brazil,StudioUniversalLatinAmerica.us@Brazil
 Brazil,TLC Latin America Brazil,TLCLatinAmerica.us@Brazil
 Brazil,TNT Latin America Brazil,TNTLatinAmerica.us@Brazil
-Brazil,TV Adorar,TVAdorar.br@SD
+Brazil,TV 3 Curitiba,TV3Curitiba.br@SD
 Brazil,TV Difusao,TVDifusao.br@SD
 Brazil,TV Encontro das Aguas,TVEncontrodasAguas.br@SD
-Brazil,TV Gazin,TVGazin.br@SD
 Brazil,TV Globo Brasilia,TVGloboBrasilia.br@SD
 Brazil,TV Litoral RN,TVLitoralRN.br@SD
 Brazil,TV Mackenzie,TVMackenzie.br@SD
@@ -42,6 +36,7 @@ Brazil,TV Petropolis,TVPetropolis.br@SD
 Brazil,TikTok Radio Brasil,TikTokRadioBrasil.br@HD
 Canada,Canada One,CanadaOne.ca@SD
 Canada,PTC Punjabi Canada,PTCPunjabiCanada.ca@SD
+Canada,Pluto TV Anime CA,PlutoTVAnime.us@CA
 Canada,Sardari TV,SardariTV.ca@SD
 Canada,Savoir media CFTU-DT,Savoirmedia.ca@CFTUDT
 Canada,Stingray DJAZZ,StingrayDJAZZ.ca@SD
@@ -58,11 +53,8 @@ Ukraine,Konkurent Ukraine,KonkurentUkraine.ua@SD
 Ukraine,Lux TV,LuxTV.ua@SD
 Ukraine,Megogo Music,MegogoMusic.ua@SD
 Ukraine,My Ukraina+,MyUkrainaPlus.ua@SD
-Ukraine,RAZ 3,RAZ3.ua@SD
 Ukraine,Rada TV,RadaTV.ua@SD
-Ukraine,Sonce+,SoncePlus.ua@SD
 Ukraine,Viasat Epic Drama Ukraine,ViasatEpicDrama.uk@Ukraine
-Ukraine,Viasat Serial,ViasatSerial.ua@HD
 United Kingdom,Aastha International,AasthaInternational.in@SD
 United Kingdom,BBC UHD 4,BBCUHD4.uk@SD
 United Kingdom,CNBC UK,CNBCUK.uk@SD
@@ -70,6 +62,7 @@ United Kingdom,FIFA+,FIFAPlus.uk@English
 United Kingdom,MBC,MBC.uk@HD
 United Kingdom,Sangat TV,SangatTV.uk@SD
 United Kingdom,TRT World,TRTWorld.tr
+United Kingdom,TalkTV,TalkTV.uk
 United Kingdom,Totalmusic 2000s,Totalmusic2000s.uk@HD
 United Kingdom,Trace UK,TraceUK.uk@HD
 United Kingdom,Zee One,ZeeOne.uk@UK
@@ -85,7 +78,6 @@ United States,ABC News Live 6,ABCNewsLive6.us@SD
 United States,ABC News Live 7,ABCNewsLive7.us@SD
 United States,ABC News Live 8,ABCNewsLive8.us@SD
 United States,ABC News Live 9,ABCNewsLive9.us@SD
-United States,Adult Swim West,AdultSwim.us@West
 United States,America's Voice,AmericasVoice.us@SD
 United States,Blue Bloods,BlueBloods.us@SD
 United States,CC-TV,CCTV.us@SD
@@ -98,15 +90,14 @@ United States,Entertainment Tonight,EntertainmentTonight.us@SD
 United States,FIFA+ United States,FIFAPlus.uk@UnitedStates
 United States,Flowers TV USA,FlowersTVUSA.us@SD
 United States,Fox Business Network,FoxBusinessNetwork.us@SD
-United States,Fox News Channel,FoxNewsChannel.us@SD
 United States,Greensboro TV,GreensboroTV.us@SD
-United States,Harvest USA,HarvestUSA.in@SD
+United States,History,History.us@East
 United States,InTouch+,InTouchPlus.us@HD
 United States,Jewelry TV 2,JewelryTV2.us@SD
 United States,KMCT-TV 39.1,KMCTTV391.us@HD
-United States,KNino,KNino.us@SD
 United States,LifevisionTV,LifevisionTV.us@SD
 United States,Local Now,LocalNow.us@SD
+United States,Love Pets,LovePets.ca@US
 United States,LoveWorld USA,LoveWorldUSA.ng@SD
 United States,MovieSphere Gold WFXT,MovieSphereGold.us@WFXT
 United States,Muslim Network TV,MuslimNetworkTV.us@SD
@@ -115,6 +106,8 @@ United States,NOST,NOST.us@SD
 United States,OWN,OWN.us@East
 United States,Pickleball TV,PickleballTV.us@HD
 United States,Placid,Placid.us@EastHD
+United States,Pluto TV Anime,PlutoTVAnime.us@US
+United States,Rahe Nejat TV,RaheNejatTV.us@SD
 United States,Retro vision TV,RetrovisionTV.do@HD
 United States,Rev and Roll,RevandRoll.us@SD
 United States,Revry Queer,RevryQueer.us@SD
@@ -127,11 +120,11 @@ United States,TVS Television Network,TVSTelevisionNetwork.us@SD
 United States,Telemundo Corpus Christi,TelemundoCorpusChristi.us@SD
 United States,The Archive,TheArchive.us@SD
 United States,The Bob Ross Channel,TheBobRossChannel.us@SD
+United States,TyC Sports USA,TyCSportsUSA.ar@SD
 United States,VICE TV,VICETV.us@SD
 United States,W14DK-D 14.2,W14DKD142.us@SD
 United States,WBTV 64.1,WBTV641.us@HD
 United States,WFTS-TV 32.1,WFTSTV321.us@HD
-United States,WLNG Radio,WLNGRadio.us@SD
 United States,WPLG 10.1,WPLG101.us@HD
 United States,WVCU-LP,WVCULP.us@SD
 United States,WVVH-CD 18.1,WVVHCD181.us@HD
